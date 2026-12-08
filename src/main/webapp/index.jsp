@@ -63,7 +63,7 @@
 </head>
 <body>
   <header>
-    <div class="logo">⚙ DevOps Hub</div>
+    <div class="logo">Bathula YK - DevOps Hub</div>
     <nav>
       <a href="#tools">Tools</a>
       <a href="#pipeline">Pipeline</a>
