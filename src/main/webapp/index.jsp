@@ -81,22 +81,22 @@
       <h2>Popular DevOps Tools</h2>
       <div class="cards">
         <article class="card">
-          <div class="icon">🐙</div>
+          <div class="icon"></div>
           <h3>Git</h3>
           <p>Track code changes and collaborate with your team.</p>
         </article>
         <article class="card">
-          <div class="icon">🐳</div>
+          <div class="icon"></div>
           <h3>Docker</h3>
           <p>Package applications into portable containers.</p>
         </article>
         <article class="card">
-          <div class="icon">🔧</div>
+          <div class="icon"></div>
           <h3>Jenkins</h3>
           <p>Automate builds, tests, and delivery pipelines.</p>
         </article>
         <article class="card">
-          <div class="icon">☸️</div>
+          <div class="icon"></div>
           <h3>Kubernetes</h3>
           <p>Deploy and manage containerized applications at scale.</p>
         </article>
