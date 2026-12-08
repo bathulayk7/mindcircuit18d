@@ -1,115 +1,121 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DEVOPS Fire</title>
-
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    overflow: hidden;
-    background: radial-gradient(
-        circle at center,
-        #581000,
-        #1a0500 55%,
-        #000 100%
-    );
-}
-
-/* Animated fire background */
-.fire {
-    position: absolute;
-    inset: 0;
-    background:
-        radial-gradient(ellipse at 50% 100%,
-        #ff4500 0%, transparent 45%),
-        radial-gradient(ellipse at 20% 100%,
-        #ff8c00 0%, transparent 35%),
-        radial-gradient(ellipse at 80% 100%,
-        #ff2200 0%, transparent 40%);
-    animation: fireGlow 2s infinite alternate;
-}
-
-@keyframes fireGlow {
-    from {
-        filter: brightness(0.8);
-        transform: scale(1);
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevOps Hub</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #0b1220;
+      color: #e5e7eb;
+      line-height: 1.6;
     }
-    to {
-        filter: brightness(1.6);
-        transform: scale(1.08);
+    header {
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #263247;
     }
-}
-
-/* DEVOPS heading */
-h1 {
-    position: relative;
-    z-index: 2;
-    font-family: Arial, sans-serif;
-    font-size: clamp(55px, 12vw, 130px);
-    font-weight: 900;
-    letter-spacing: 12px;
-    text-transform: uppercase;
-
-    background: linear-gradient(
-        180deg,
-        #fff7b0,
-        #ffae00,
-        #ff4500,
-        #b30000
-    );
-
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-
-    filter: drop-shadow(0 0 15px #ff4500)
-            drop-shadow(0 0 35px #ff2200);
-
-    animation: flicker 1.5s infinite alternate;
-}
-
-@keyframes flicker {
-    0% {
-        filter: drop-shadow(0 0 10px #ff4500);
+    .logo { color: #38bdf8; font-size: 22px; font-weight: bold; }
+    nav a {
+      color: #cbd5e1; text-decoration: none; margin-left: 22px;
+      font-size: 14px;
     }
-    100% {
-        filter: drop-shadow(0 0 30px #ffae00)
-                drop-shadow(0 0 60px #ff2200);
+    nav a:hover { color: #38bdf8; }
+    .hero {
+      text-align: center;
+      padding: 75px 20px 60px;
+      background: radial-gradient(circle at top, #17345a, #0b1220 65%);
     }
-}
-
-.subtitle {
-    position: absolute;
-    top: 62%;
-    z-index: 2;
-    color: #ffcc99;
-    font-family: Arial, sans-serif;
-    letter-spacing: 6px;
-    font-size: 14px;
-}
-</style>
+    .hero h1 { font-size: clamp(32px, 5vw, 52px); margin-bottom: 14px; }
+    .hero h1 span { color: #38bdf8; }
+    .hero p { max-width: 620px; margin: 0 auto 26px; color: #aebbd0; }
+    .button {
+      display: inline-block; padding: 11px 22px; border-radius: 7px;
+      background: #0284c7; color: white; text-decoration: none; font-weight: bold;
+    }
+    main { width: min(1000px, 88%); margin: 48px auto; }
+    h2 { text-align: center; margin-bottom: 25px; font-size: 27px; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 18px; }
+    .card {
+      background: #141f32; border: 1px solid #263850; border-radius: 12px;
+      padding: 22px; text-align: center;
+    }
+    .card .icon { font-size: 30px; margin-bottom: 9px; }
+    .card h3 { color: #7dd3fc; margin-bottom: 7px; }
+    .card p { color: #aebbd0; font-size: 14px; }
+    .pipeline {
+      margin-top: 45px; padding: 25px; background: #141f32;
+      border: 1px solid #263850; border-radius: 12px; text-align: center;
+    }
+    .steps { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+    .step { background: #1e3a5f; padding: 9px 14px; border-radius: 7px; color: #bae6fd; }
+    footer { text-align: center; padding: 22px; color: #8291a8; border-top: 1px solid #263247; font-size: 13px; }
+    @media (max-width: 520px) {
+      header { flex-direction: column; gap: 12px; }
+      nav a { margin: 0 8px; }
+      .hero { padding-top: 55px; }
+    }
+  </style>
 </head>
-
 <body>
+  <header>
+    <div class="logo">⚙ DevOps Hub</div>
+    <nav>
+      <a href="#tools">Tools</a>
+      <a href="#pipeline">Pipeline</a>
+    </nav>
+  </header>
 
-<div class="fire"></div>
+  <section class="hero">
+    <h1>Build. Deploy. <span>Automate.</span></h1>
+    <p>Discover how DevOps brings development and operations together to deliver software faster, safer, and more reliably.</p>
+    <a class="button" href="#tools">Explore DevOps</a>
+  </section>
 
-<h1>BATHULA YK </h1>
+  <main>
+    <section id="tools">
+      <h2>Popular DevOps Tools</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="icon">🐙</div>
+          <h3>Git</h3>
+          <p>Track code changes and collaborate with your team.</p>
+        </article>
+        <article class="card">
+          <div class="icon">🐳</div>
+          <h3>Docker</h3>
+          <p>Package applications into portable containers.</p>
+        </article>
+        <article class="card">
+          <div class="icon">🔧</div>
+          <h3>Jenkins</h3>
+          <p>Automate builds, tests, and delivery pipelines.</p>
+        </article>
+        <article class="card">
+          <div class="icon">☸️</div>
+          <h3>Kubernetes</h3>
+          <p>Deploy and manage containerized applications at scale.</p>
+        </article>
+      </div>
+    </section>
 
-<div class="subtitle">
-    AUTOMATE • DEPLOY • INNOVATE
-</div>
+    <section class="pipeline" id="pipeline">
+      <h2>Simple CI/CD Pipeline</h2>
+      <p>Move code from development to production through automated steps.</p>
+      <div class="steps">
+        <span class="step">1. Code</span>
+        <span class="step">2. Build</span>
+        <span class="step">3. Test</span>
+        <span class="step">4. Deploy</span>
+        <span class="step">5. Monitor</span>
+      </div>
+    </section>
+  </main>
 
+  <footer>© 2026 DevOps Hub · Learn, automate, and deliver.</footer>
 </body>
 </html>
