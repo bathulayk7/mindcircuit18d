@@ -17,14 +17,15 @@
 	<distributionManagement>
 		 <snapshotRepository>
 		    <id>NexusRepo</id>
-		    <url>http://34.201.119.102:8081/repository/batch16d-repo-snapshot/</url>
+		    <url>http://13.204.79.239:8081/repository/batch18d-repo-snapshot/</url>
 		 </snapshotRepository>
 		
 		<repository>
 		    <id>NexusRepo</id>
-		    <url>http://34.201.119.102:8081/repository/batch16d-repo-release/</url>
+		    <url>http://13.204.79.239:8081/repository/batch18d-repo-release/</url>
 		</repository>
   	</distributionManagement>
+
     
     <build>
         <plugins>
